@@ -1,0 +1,6 @@
+{
+  "name": "ICT MCQ Master - All Exams BD",
+  "description": "Offline Bangla ICT MCQ preparation app with 50-question quiz sets, Sudden Death mode, Smart Revision calendar, and A4 PDF Maker by Evo App Studios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
